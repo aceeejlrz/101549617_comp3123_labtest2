@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# environment variables (API keys)
+.env
+.env*.local
+
+# course handout (not part of the app)
+COMP3123_Lab_Test_2.pdf
+
+# logs / editor
+*.log
+.DS_Store
+.vscode/
+.idea/
+.vercel
